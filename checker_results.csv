@@ -1,0 +1,31 @@
+id,text,given_label,correct_label,is_correct,suggested_label,reason,truly_wrong,flagged
+1,My card was charged twice this month,billing,billing,True,billing,Duplicate charge is a billing issue.,False,False
+2,The app crashes when I open it,technical,technical,True,technical,app crash is a technical issue,False,False
+3,My parcel has not arrived after 10 days,delivery,delivery,True,delivery,Matches delivery issue.,False,False
+4,I want my money back for this order,refund,refund,True,refund,refund request,False,False
+5,Please update my invoice address,billing,billing,True,billing,request to update invoice address,False,False
+6,I cannot reset my password,delivery,technical,False,technical,Password reset is a technical issue,True,True
+7,The package came damaged,delivery,delivery,True,delivery,Damaged package is a delivery issue.,False,False
+8,How do I change my profile photo,other,other,False,technical,"Changing a profile photo is a feature of the app/website, so it falls under technical support.",False,True
+9,I was charged after I cancelled,refund,billing,True,refund,User is requesting a refund for a charge after cancellation.,True,False
+10,The website is very slow today,technical,technical,True,technical,website performance issue,False,False
+11,Return my payment for the broken item,refund,refund,True,refund,refund request for broken item,False,False
+12,My order shows delivered but I got nothing,technical,delivery,False,delivery,"The email concerns a missing delivery, not a technical problem.",True,True
+13,Do you have a student discount,other,other,True,other,"The query is a general pricing question, not a billing issue.",False,False
+14,Login page shows error 500,technical,technical,True,technical,Login page error is a technical issue,False,False
+15,I need a receipt for my last payment,billing,billing,True,billing,request for a payment receipt,False,False
+16,I was billed for a plan I never chose,billing,billing,True,billing,billing issue about unauthorized charge,False,False
+17,Refund still not received after 2 weeks,billing,refund,False,refund,refund request,True,True
+18,The app will not update on my phone,technical,technical,True,technical,app update issue is a technical problem,False,False
+19,Courier left my parcel at the wrong address,delivery,delivery,True,delivery,Parcel was delivered to the wrong address.,False,False
+20,Can I talk to a manager,other,other,True,other,"The request to speak with a manager is a general inquiry, not related to billing, delivery, refund, or technical issues.",False,False
+21,Payment failed but money was deducted,technical,billing,False,billing,"Payment issue relates to billing, not technical.",True,True
+22,Please cancel my order and refund me,refund,refund,True,refund,The request is for a refund.,False,False
+23,The delivery date keeps changing,delivery,delivery,True,delivery,Matches delivery issue.,False,False
+24,Search button does not work on the site,delivery,technical,False,technical,search button not working is a website bug,True,True
+25,What are your working hours,other,other,True,other,"The email asks about business hours, a general question not fitting other categories.",False,False
+26,I received the wrong item and want a refund,delivery,refund,False,refund,refund request for wrong item,True,True
+27,Dark mode is not saving my setting,technical,technical,True,technical,Setting not persisting is a technical issue.,False,False
+28,Why is my subscription price higher now,billing,billing,True,billing,subscription price change is a billing issue,False,False
+29,My tracking number shows no updates,technical,delivery,False,delivery,tracking issue relates to delivery,True,True
+30,connect me to customer help executive,technical,other,False,other,"request for help, not a technical issue",True,True

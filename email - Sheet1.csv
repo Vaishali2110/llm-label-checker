@@ -1,0 +1,31 @@
+id,text,given_label,correct_label
+1,My card was charged twice this month,billing,billing
+2,The app crashes when I open it,technical,technical
+3,My parcel has not arrived after 10 days,delivery,delivery
+4,I want my money back for this order,refund,refund
+5,Please update my invoice address,billing,billing
+6,I cannot reset my password,delivery,technical
+7,The package came damaged,delivery,delivery
+8,How do I change my profile photo,other,other
+9,I was charged after I cancelled,refund,billing
+10,The website is very slow today,technical,technical
+11,Return my payment for the broken item,refund,refund
+12,My order shows delivered but I got nothing,technical,delivery
+13,Do you have a student discount,other,other
+14,Login page shows error 500,technical,technical
+15,I need a receipt for my last payment,billing,billing
+16,I was billed for a plan I never chose,billing,billing
+17,Refund still not received after 2 weeks,billing,refund
+18,The app will not update on my phone,technical,technical
+19,Courier left my parcel at the wrong address,delivery,delivery
+20,Can I talk to a manager,other,other
+21,Payment failed but money was deducted,technical,billing
+22,Please cancel my order and refund me,refund,refund
+23,The delivery date keeps changing,delivery,delivery
+24,Search button does not work on the site,delivery,technical
+25,What are your working hours,other,other
+26,I received the wrong item and want a refund,delivery,refund
+27,Dark mode is not saving my setting,technical,technical
+28,Why is my subscription price higher now,billing,billing
+29,My tracking number shows no updates,technical,delivery
+30,connect me to customer help executive,technical,other
